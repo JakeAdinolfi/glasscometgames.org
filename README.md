@@ -9,4 +9,4 @@ game itself stays in its private repository, where this folder is the source).
   with what the game collects)
 - `press.html`: press kit (fact sheet, description, screenshots, logos)
 - `CNAME`: the custom domain; `.nojekyll`: serve files as they are
-- `app-ads.txt`: to add once the AdMob publisher ID exists
+- `app-ads.txt`: authorises Google (AdMob publisher pub-8367714955954885) to sell the app's ad space; AdMob checks it before serving full ads
